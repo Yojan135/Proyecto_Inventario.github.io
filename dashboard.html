@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexo Core | Control de Inventario</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --verde-principal: #198754;
+      --verde-oscuro: #146c43;
+      --gris-fondo: #f8f9fa;
+      --texto-oscuro: #212529;
+      --texto-claro: #6c757d;
+    }
+
+    body {
+      color: var(--texto-oscuro);
+      background-color: #ffffff;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    .navbar {
+      background-color: #ffffff; 
+      border-bottom: 1px solid #dee2e6;
+      padding: 12px 0;
+    }
+
+    .navbar-brand {
+      color: var(--verde-principal);
+      font-weight: 700;
+      font-size: 1.4rem;
+      text-decoration: none;
+    }
+
+    .navbar-nav .nav-link {
+      color: var(--texto-oscuro);
+      font-weight: 500;
+      margin: 0 8px;
+    }
+
+    .navbar-nav .nav-link:hover {
+      color: var(--verde-principal);
+    }
+
+    .btn-admin {
+      background-color: var(--verde-principal);
+      color: #ffffff;
+      font-weight: 600;
+      border: none;
+      padding: 8px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+
+    .btn-admin:hover {
+      background-color: var(--verde-oscuro);
+      color: #ffffff;
+    }
+    .hero-inventario {
+      background-color: var(--verde-principal);
+      color: #ffffff;
+      padding: 80px 0;
+      border-bottom-left-radius: 24px;
+      border-bottom-right-radius: 24px;
+      margin-bottom: 60px;
+    }
+
+    .hero-inventario h1 {
+      font-weight: 800;
+      font-size: 3.5rem;
+      margin-bottom: 15px;
+    }
+
+    .hero-inventario p {
+      font-size: 1.25rem;
+      max-width: 700px;
+      margin: 0 auto;
+      opacity: 0.9;
+    }
+    .categorias-inventario h2 {
+      color: var(--verde-principal);
+      font-weight: 700;
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+
+    .lead-sub {
+      color: var(--texto-claro);
+      max-width: 500px;
+      margin: 0 auto 50px;
+    }
+
+    .item-card {
+      border: none;
+      border-radius: 16px;
+      overflow: hidden;
+      background-color: var(--gris-fondo);
+      text-align: center;
+      transition: transform 0.2s;
+    }
+
+    .item-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .img-box {
+      height: 200px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #e9ecef;
+    }
+
+    .img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .card-body {
+      padding: 20px;
+    }
+
+    .card-title {
+      font-weight: 600;
+      font-size: 1.1rem;
+      margin-bottom: 5px;
+    }
+
+    .card-text {
+      font-size: 0.9rem;
+      color: var(--texto-claro);
+    }
+    footer {
+      background-color: var(--gris-fondo);
+      border-top: 1px solid #dee2e6;
+      padding: 30px 0;
+      margin-top: 80px;
+      font-size: 0.9rem;
+      color: var(--texto-claro);
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand">Nexo Core</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center">
+          <li class="nav-item">
+          <a class="btn btn-outline-success btn-sm" href="index_inicio_sesion.html">Volver</a>
+        </li>
+          <li class="nav-item ms-lg-3">
+            <a class="btn-admin" href="index1.html">Ingresar Admin</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <section class="hero-inventario text-center">
+    <div class="container">
+      <h1>Nexo Core | Gestión de Inventario</h1>
+      <p class="lead">
+        Sistema centralizado para el control total de tus insumos, materias primas y productos terminados a base de té.
+      </p>
+    </div>
+  </section>
+  <section class="categorias-inventario">
+    <div class="container text-center">
+      <h2>Cada producto empieza con un buen control</h2>
+
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-4 col-lg-3">
+        <div class="item-card h-100">
+          <div class="img-box">
+            <img src="imagenes/bebida1.webp" alt="Insumos Secos">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Productos</h3>
+          </div>
+        </div>
+      </div>
+        <div class="col-md-4 col-lg-3">
+          <div class="item-card h-100">
+            <div class="img-box">
+              <img src="imagenes/inventario.jpg" alt="Lácteos y Bases">
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Inventario</h3>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 col-lg-3">
+          <div class="item-card h-100">
+            <div class="img-box">
+              <img src="imagenes/bebidas2.webp" alt="Frutas y Toppings">
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Recetas e Ingredientes</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container text-center">
+      <p>&copy; 2024 Nexo Core - Sistema de Control de Inventario.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
